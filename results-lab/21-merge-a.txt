@@ -1,0 +1,7 @@
+NAIVE_PWD=/workspace/iotxing-draft-2026-12-03/lab/shop
+NAIVE_HEAD=09d4160639583e465e7edfe106ac0844dae881b6
+NAIVE_BRANCH=main
+.........                                                                [100%]
+9 passed in 0.01s
+PYTEST_EXIT=0
+MERGE_EXIT=0

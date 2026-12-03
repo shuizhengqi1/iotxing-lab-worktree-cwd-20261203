@@ -1,0 +1,11 @@
+{
+  "pwd": "/workspace/iotxing-draft-2026-12-03/lab/shop-wt",
+  "git_toplevel": "/workspace/iotxing-draft-2026-12-03/lab/shop-wt",
+  "git_head": "09d4160639583e465e7edfe106ac0844dae881b6",
+  "git_head_short": "09d416063958",
+  "git_branch": "feat/refund-reason",
+  "git_common_dir": "/workspace/iotxing-draft-2026-12-03/lab/shop/.git",
+  "worktree_list": "worktree /workspace/iotxing-draft-2026-12-03/lab/shop\nHEAD 09d4160639583e465e7edfe106ac0844dae881b6\nbranch refs/heads/main\n\nworktree /workspace/iotxing-draft-2026-12-03/lab/shop-wt\nHEAD 09d4160639583e465e7edfe106ac0844dae881b6\nbranch refs/heads/feat/refund-reason",
+  "refund_file": "/workspace/iotxing-draft-2026-12-03/lab/shop-wt/src/shop/refund.py",
+  "refund_import_err": ""
+}

@@ -1,0 +1,15 @@
+TIME=2026-12-03T18:41:21+08:00
+PWD=/workspace/iotxing-draft-2026-12-03/lab/shop
+TOPLEVEL=/workspace/iotxing-draft-2026-12-03/lab/shop
+HEAD=289ff39a53a3611932a7b76a58c26743c7085506
+HEAD_SHORT=289ff39a53a3
+BRANCH=main
+COMMON_DIR=.git
+WORKTREE_LIST=
+/workspace/iotxing-draft-2026-12-03/lab/shop       289ff39 [main]
+/workspace/iotxing-draft-2026-12-03/lab/shop-wt    0912373 [feat/refund-reason]
+/workspace/iotxing-draft-2026-12-03/lab/shop-wt-b  4e66873 [feat/refund-reason-safe]
+REFUND_FILE=
+/workspace/iotxing-draft-2026-12-03/lab/shop/src/shop/refund.py
+PYTEST_EXIT=1
+PROBE_EXIT=0

@@ -1,0 +1,1 @@
+PROBE_RESULT=rejected reason=order ord_1002 status shipped cannot be refunded

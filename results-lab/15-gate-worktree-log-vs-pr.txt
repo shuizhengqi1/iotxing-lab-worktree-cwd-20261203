@@ -1,0 +1,3 @@
+PROVENANCE_GATE=REFUSE
+pytest exit 1, not 0
+GATE_WT_LOG=1

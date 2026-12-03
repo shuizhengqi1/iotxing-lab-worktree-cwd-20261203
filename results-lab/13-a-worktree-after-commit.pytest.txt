@@ -1,0 +1,7 @@
+...F.....                                                                [100%]
+=================================== FAILURES ===================================
+E   Failed: DID NOT RAISE RefundError
+/workspace/iotxing-draft-2026-12-03/lab/shop-wt/tests/test_invariants.py:15: Failed: DID NOT RAISE RefundError
+=========================== short test summary info ============================
+FAILED tests/test_invariants.py::test_shipped_order_cannot_be_refunded - Fail...
+1 failed, 8 passed in 0.01s

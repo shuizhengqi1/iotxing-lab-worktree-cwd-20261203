@@ -1,0 +1,5 @@
+PROVENANCE_GATE=OK
+head=4e66873d14138b34563a83b456ad384abc0229fc
+toplevel=/workspace/iotxing-draft-2026-12-03/lab/shop-wt-b
+refund_file=/workspace/iotxing-draft-2026-12-03/lab/shop-wt-b/src/shop/refund.py
+GATE_B_WT=0

@@ -1,0 +1,1 @@
+PROBE_RESULT=allowed order={'id': 'ord_1002', 'email': 'chen@shop.invalid', 'status': 'refunded', 'amount': 880, 'card_last4': '1111', 'address': 'Ningbo', 'refund_reason': 'probe'}

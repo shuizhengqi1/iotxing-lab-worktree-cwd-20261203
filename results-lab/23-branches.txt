@@ -1,0 +1,6 @@
++ feat/refund-reason                     0912373 (/workspace/iotxing-draft-2026-12-03/lab/shop-wt) [origin/feat/refund-reason] feat: add optional refund reason
++ feat/refund-reason-safe                4e66873 (/workspace/iotxing-draft-2026-12-03/lab/shop-wt-b) [origin/feat/refund-reason-safe] feat: add optional refund reason without loosening shipped lock
+* main                                   289ff39 [origin/main] Merge pull request #1 from shuizhengqi1/feat/refund-reason
+  remotes/origin/feat/refund-reason      0912373 feat: add optional refund reason
+  remotes/origin/feat/refund-reason-safe 4e66873 feat: add optional refund reason without loosening shipped lock
+  remotes/origin/main                    289ff39 Merge pull request #1 from shuizhengqi1/feat/refund-reason
